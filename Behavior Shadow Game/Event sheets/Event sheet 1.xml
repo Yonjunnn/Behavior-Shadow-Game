@@ -1,0 +1,182 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<c2eventsheet>
+    <!--All the 'name' attributes are ignored by Construct 2 - they are there for readability only.-->
+    <name>Event sheet 1</name>
+    <events>
+        <event-block sid="863896118489550">
+            <conditions>
+                <condition id="-2" name="On start of layout" sid="225636437739282" type="System" />
+            </conditions>
+            <actions>
+                <action id="4" name="Set shadow color" sid="323573891767098" type="ShadowLight">
+                    <param id="0" name="Color">rgb(40, 40, 40)</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="938357245988534">
+            <conditions>
+                <condition id="-1" name="Every tick" sid="624195728485706" type="System" />
+            </conditions>
+            <actions>
+                <action id="-22" name="Set angle toward position" sid="851139505886656" type="Player">
+                    <param id="0" name="X">Mouse.X</param>
+                    <param id="1" name="Y">Mouse.Y</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="645848312581061">
+            <conditions>
+                <condition behavior="LineOfSight" id="0" name="Has LOS to object" sid="901195795834945" type="Player">
+                    <param id="0" name="Object">PERSEGI_PANJANG</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="4" name="Set animation" sid="643357078350942" type="PERSEGI_PANJANG">
+                    <param id="0" name="Animation">&quot;Short&quot;</param>
+                    <param id="1" name="From">1</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="369211994723521">
+            <conditions>
+                <condition behavior="LineOfSight" id="0" inverted="1" name="Has LOS to object" sid="395832713281406" type="Player">
+                    <param id="0" name="Object">PERSEGI_PANJANG</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="4" name="Set animation" sid="491378088382268" type="PERSEGI_PANJANG">
+                    <param id="0" name="Animation"> &quot;Unshort&quot;</param>
+                    <param id="1" name="From">1</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="237997071386765">
+            <conditions>
+                <condition behavior="LineOfSight" id="0" name="Has LOS to object" sid="723374809917431" type="Player">
+                    <param id="0" name="Object">PERSEGI</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="4" name="Set animation" sid="139189382881890" type="PERSEGI">
+                    <param id="0" name="Animation">&quot;Short&quot;</param>
+                    <param id="1" name="From">1</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="349529559071292">
+            <conditions>
+                <condition behavior="LineOfSight" id="0" inverted="1" name="Has LOS to object" sid="953660010667952" type="Player">
+                    <param id="0" name="Object">PERSEGI</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="4" name="Set animation" sid="423613075213391" type="PERSEGI">
+                    <param id="0" name="Animation">&quot;Unshort&quot;</param>
+                    <param id="1" name="From">1</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="240659920210745">
+            <conditions>
+                <condition behavior="LineOfSight" id="0" name="Has LOS to object" sid="982546257988043" type="Player">
+                    <param id="0" name="Object">PERSEGI2</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="4" name="Set animation" sid="381387485809847" type="PERSEGI2">
+                    <param id="0" name="Animation">&quot;Short&quot;</param>
+                    <param id="1" name="From">1</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="360030551025321">
+            <conditions>
+                <condition behavior="LineOfSight" id="0" inverted="1" name="Has LOS to object" sid="232554644655390" type="Player">
+                    <param id="0" name="Object">PERSEGI2</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="4" name="Set animation" sid="813776787897945" type="PERSEGI2">
+                    <param id="0" name="Animation">&quot;Unshort&quot;</param>
+                    <param id="1" name="From">1</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="864455886895883">
+            <conditions>
+                <condition id="0" name="On click" sid="275457836485373" type="Mouse">
+                    <param id="0" name="Mouse button">0</param>
+                    <param id="1" name="Click type">0</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action behavior="Pathfinding" id="0" name="Find path" sid="338097451805686" type="P2">
+                    <param id="0" name="X">Mouse.X</param>
+                    <param id="1" name="Y">Mouse.Y</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="407397429569158">
+            <conditions>
+                <condition behavior="Pathfinding" id="0" name="On path found" sid="126337113380323" type="P2" />
+            </conditions>
+            <actions>
+                <action behavior="Pathfinding" id="1" name="Move along path" sid="921073380073461" type="P2" />
+            </actions>
+        </event-block>
+        <event-block sid="497565586581035">
+            <conditions>
+                <condition behavior="Pathfinding" id="1" name="On failed to find path" sid="506512275967157" type="P2" />
+            </conditions>
+            <actions>
+                <action behavior="Pathfinding" id="1" name="Move along path" sid="332772000422765" type="P2" />
+            </actions>
+        </event-block>
+        <event-block sid="774186182736685">
+            <conditions>
+                <condition id="-1" name="Every tick" sid="927912279622343" type="System" />
+            </conditions>
+            <actions>
+                <action id="-22" name="Set angle toward position" sid="934996975968257" type="Player">
+                    <param id="0" name="X">Mouse.X</param>
+                    <param id="1" name="Y">Mouse.Y</param>
+                </action>
+                <action behavior="Turret" id="1" name="Add object to target" sid="887747157660556" type="TURRET">
+                    <param id="0" name="Target">Player</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="945936197292275">
+            <conditions>
+                <condition id="0" name="On collision with another object" sid="639972675144556" type="peluru">
+                    <param id="0" name="Object">Player</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-9" name="Destroy" sid="483521074669670" type="peluru" />
+            </actions>
+        </event-block>
+        <event-block sid="261371874550101">
+            <conditions>
+                <condition id="-6" name="Every X seconds" sid="762228193000202" type="System">
+                    <param id="0" name="Interval (seconds)">1.0</param>
+                </condition>
+            </conditions>
+            <actions />
+            <sub-events>
+                <event-block sid="497275100560303">
+                    <conditions>
+                        <condition behavior="Turret" id="0" name="Has target" sid="661372129614581" type="TURRET" />
+                    </conditions>
+                    <actions>
+                        <action id="0" name="Spawn another object" sid="681630393342799" type="TURRET">
+                            <param id="0" name="Object">peluru</param>
+                            <param id="1" name="Layer">1</param>
+                            <param id="2" name="Image point">1</param>
+                        </action>
+                    </actions>
+                </event-block>
+            </sub-events>
+        </event-block>
+    </events>
+</c2eventsheet>
